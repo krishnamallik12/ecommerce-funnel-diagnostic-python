@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge) ![Seaborn](https://img.shields.io/badge/Seaborn-7db0a0?style=for-the-badge)
 
-**Dataset:** Maven Fuzzy Factory - ~472,871 sessions, 32,313 orders, Mar 2012–Mar 2015
+**Dataset:** Maven Fuzzy Factory , ~472,871 sessions, 32,313 orders, Mar 2012–Mar 2015
 **Notebook:** [View the full analysis here](https://github.com/krishnamallik12/ecommerce-funnel-diagnostic-python/blob/main/notebook.ipynb) 
 ---
 
